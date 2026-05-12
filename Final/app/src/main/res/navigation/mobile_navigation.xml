@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@id/nav_alimento">
+
+    <fragment
+        android:id="@+id/nav_alimento"
+        android:name="com.ulp.afinal.ui.alimentos.AlimentoFragment"
+        android:label="@string/registrar_comidas"
+        tools:layout="@layout/fragment_alimento">
+        <action
+            android:id="@+id/action_nav_alimento_to_nav_agregar_comida"
+            app:destination="@id/nav_agregar_comida" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_agregar_comida"
+        android:name="com.ulp.afinal.ui.alimentos.AgregarComidaFragment"
+        android:label="Agregar comida"
+        tools:layout="@layout/fragment_agregar_comida" />
+
+    <fragment
+        android:id="@+id/nav_calculo"
+        android:name="com.ulp.afinal.ui.calculo.CalculoFragment"
+        android:label="@string/objetivo"
+        tools:layout="@layout/fragment_calculo" />
+
+    <fragment
+        android:id="@+id/nav_ejercicio"
+        android:name="com.ulp.afinal.ui.ejercicios.EjercicioFragment"
+        android:label="@string/registrar_ejercicios"
+        tools:layout="@layout/fragment_ejercicio">
+        <action
+            android:id="@+id/action_nav_ejercicio_to_nav_agregar_ejercicio"
+            app:destination="@id/nav_agregar_ejercicio" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_agregar_ejercicio"
+        android:name="com.ulp.afinal.ui.ejercicios.AgregarEjercicioFragment"
+        android:label="Agregar ejercicio"
+        tools:layout="@layout/fragment_agregar_ejercicio" />
+    <fragment
+        android:id="@+id/nav_perfil"
+        android:name="com.ulp.afinal.ui.perfil.PerfilFragment"
+        android:label="@string/mi_perfil"
+        tools:layout="@layout/fragment_perfil">
+        <action
+            android:id="@+id/action_nav_perfil_to_nav_alimento"
+            app:destination="@id/nav_alimento" />
+    </fragment>
+    <fragment
+        android:id="@+id/nav_salir"
+        android:name="com.ulp.afinal.ui.logout.LogoutFragment"
+        android:label="@string/cerrar_sesion"
+        tools:layout="@layout/fragment_logout" />
+    <action
+        android:id="@+id/action_nav_salir_to_nav_alimento"
+        app:destination="@id/nav_alimento" />
+
+
+</navigation>

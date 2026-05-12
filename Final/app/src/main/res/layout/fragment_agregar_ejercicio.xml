@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@color/blanco">
+
+    <EditText
+        android:id="@+id/etBuscarEjercicio"
+        android:layout_width="match_parent"
+        android:textColor="@color/black"
+        android:textColorHint="@color/gris_texto"
+        android:background="@drawable/bg_edittext"
+        android:paddingStart="12dp"
+        android:layout_height="52dp"
+        android:hint="Buscar ejercicio"
+        android:inputType="text"
+        android:layout_marginBottom="8dp"/>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvResultadosEjercicio"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"/>
+
+    <EditText
+        android:id="@+id/etSeries"
+        android:layout_width="match_parent"
+        android:textColor="@color/black"
+        android:textColorHint="@color/gris_texto"
+        android:background="@drawable/bg_edittext"
+        android:paddingStart="12dp"
+        android:layout_height="52dp"
+        android:hint="Series"
+        android:inputType="number"
+        android:layout_marginTop="8dp"/>
+
+    <EditText
+        android:id="@+id/etRepeticiones"
+        android:layout_width="match_parent"
+        android:textColor="@color/black"
+        android:textColorHint="@color/gris_texto"
+        android:background="@drawable/bg_edittext"
+        android:paddingStart="12dp"
+        android:layout_height="52dp"
+        android:hint="Repeticiones por serie"
+        android:inputType="number"
+        android:layout_marginTop="8dp"/>
+
+    <TextView
+        android:id="@+id/tvPesoSeleccionado"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Peso: 0 kg"
+        android:textSize="16sp"
+        android:textColor="@color/verde"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginTop="8dp"/>
+
+    <SeekBar
+        android:id="@+id/seekBarPeso"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:max="80"
+        android:layout_marginTop="4dp"/>
+
+    <TextView
+        android:id="@+id/tvEjercicioSeleccionado"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="14sp"
+        android:textColor="@color/naranja"
+        android:textStyle="bold"
+        android:layout_marginTop="8dp"
+        android:visibility="gone"/>
+
+    <Button
+        android:id="@+id/btnAgregar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Agregar"
+        android:backgroundTint="@color/verde"
+        android:textColor="@color/blanco"
+        android:layout_marginTop="8dp"/>
+
+</LinearLayout>

@@ -1,0 +1,6 @@
+<!-- res/drawable/bg_edittext.xml -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="@color/blanco"/>           <!-- fondo blanco -->
+    <corners android:radius="12dp"/>                 <!-- bordes más redondeados (queda más moderno) -->
+    <stroke android:width="2dp" android:color="@color/verde"/>   <!-- borde verde de 2dp -->
+</shape>
