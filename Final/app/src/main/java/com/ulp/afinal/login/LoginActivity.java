@@ -46,7 +46,7 @@ public class LoginActivity extends AppCompatActivity {
         binding.btnLogin.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View view) {
-                Log.d("LOGIN", "boton presionado");
+
                 viewModel.logueo(binding.etUsuario.getText().toString(), binding.etContrasena.getText().toString());
             }
         });

@@ -13,6 +13,9 @@ navigationUi = "2.9.5"
 navigationFragmentVersion = "2.9.7"
 activity = "1.12.4"
 legacySupportV4 = "1.0.0"
+androidxNavigationFragment = "2.4.2"
+navigationUiVersion = "2.9.8"
+androidxNavigationFragmentVersion = "2.9.8"
 
 [libraries]
 junit = { group = "junit", name = "junit", version.ref = "junit" }
@@ -28,6 +31,9 @@ navigation-ui = { group = "androidx.navigation", name = "navigation-ui", version
 androidx-navigation-fragment = { group = "androidx.navigation", name = "navigation-fragment", version.ref = "navigationFragmentVersion" }
 androidx-activity = { group = "androidx.activity", name = "activity", version.ref = "activity" }
 androidx-legacy-support-v4 = { group = "androidx.legacy", name = "legacy-support-v4", version.ref = "legacySupportV4" }
+androidx-navigation-navigation-fragment = { group = "androidx.navigation", name = "navigation-fragment", version.ref = "androidxNavigationFragment" }
+androidx-navigation-ui = { group = "androidx.navigation", name = "navigation-ui", version.ref = "navigationUiVersion" }
+androidx-navigation-navigation-fragment2 = { group = "androidx.navigation", name = "navigation-fragment", version.ref = "androidxNavigationFragmentVersion" }
 
 [plugins]
 android-application = { id = "com.android.application", version.ref = "agp" }
