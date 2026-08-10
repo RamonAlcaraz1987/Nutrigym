@@ -4,7 +4,7 @@ App Android nativa (Java) para el seguimiento de nutrición y entrenamiento. Per
 
 ## 🖼️ Vista previa
 
-![NutriGym - Login, registrar comidas, menú y agregar ejercicio](res/drawable/demo-nutrygim.png)
+![NutriGym - Login, registrar comidas, menú y agregar ejercicio](/demo-nutrigym(1).png)
 
 *De izquierda a derecha: login (con opción de Google), pantalla de registro de comidas por horario con conteo de macros, menú de navegación, y búsqueda + carga de ejercicios con series y repeticiones.*
 
